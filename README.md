@@ -58,6 +58,24 @@ The following models were implemented and compared:
 
 XGBoost was selected based on its highest validation F1-score.
 
+---
+
+## Project Visualisations
+
+### 1. Model Performance Comparison
+![Model Performance Comparison](PerformanceComparison.png)
+
+### 2. Precision-Recall Curve
+![Precision-Recall Curve](PrecisionRecall.png)
+
+### 3. ROC Curve
+![ROC Curve](ROCCurve.png)
+
+### 4. XGBoost Model Results
+![XGBoost Results](XGBoost.png)
+
+---
+
 ## Final Model Performance — XGBoost
 
 | Metric | Score |
