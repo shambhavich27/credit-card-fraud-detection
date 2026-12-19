@@ -76,6 +76,23 @@ XGBoost was selected based on its highest validation F1-score.
 
 ---
 
+## Model Results and Key Findings
+
+XGBoost was selected as the final model based on its validation performance and evaluation on the unseen test dataset.
+
+### Key Findings
+
+- **Precision (85.39%):** 85.39% of the transactions predicted as fraudulent were actually fraudulent.
+- **Recall (77.55%):** The model successfully identified 77.55% of all actual fraudulent transactions.
+- **F1-Score (81.28%):** Indicates a balance between precision and recall.
+- **ROC-AUC (98.13%):** Demonstrates the model's strong ability to distinguish between legitimate and fraudulent transactions.
+
+### Conclusion
+
+The XGBoost model achieved strong fraud-detection performance despite the highly imbalanced nature of the dataset. Its high precision indicates that most flagged transactions were genuinely fraudulent, while its recall shows that it identified a substantial proportion of actual fraud cases.
+
+The results also highlight the importance of using multiple evaluation metrics rather than relying solely on accuracy when working with imbalanced classification problems.
+
 ## Final Model Performance — XGBoost
 
 | Metric | Score |
