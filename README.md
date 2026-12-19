@@ -69,19 +69,6 @@ XGBoost was selected based on its highest validation F1-score.
 
 The model was evaluated using precision, recall, F1-score, ROC-AUC, Average Precision and confusion matrix analysis.
 
-## Project Visualisations
-
-### 1. Model Performance Comparison
-![Performance Comparison](Performance%20Comparison.png)
-
-### 2. Precision-Recall Curve
-![Precision Recall](PrecisionRecall.png)
-
-### 3. ROC Curve
-![ROC Curve](ROC.png)
-
-### 4. XGBoost Results
-![XGBoost Results](XG_Boost.png)
 
 
 ## Project Structure
